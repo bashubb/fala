@@ -242,3 +242,70 @@
   .chapter .ic { width: 40px; height: 40px; }
   .chapter .txt span { font-size: 13px; line-height: 18px; }
 }
+
+/* ===== One landscape down the page (meadow.js) =====
+   Each section has its own sky colour; the strip of hills at its foot ends in the next sky (--next). */
+.world { position: relative; overflow: hidden; background: var(--sky); }
+.world > .wrap, .world > .film-grid { position: relative; z-index: 1; }
+.sec-sky { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.land { position: relative; z-index: 0; height: var(--land-h, 340px); margin-top: var(--lift, 0px); margin-bottom: -2px; }
+.land canvas { display: block; width: 100%; height: 100%; -webkit-tap-highlight-color: transparent; }
+.world.pad { padding-bottom: 0; }
+
+.hero-birds { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.w-hero { --sky: #e3ece4; --next: #24433d; padding-bottom: 0; }
+/* desktop: the first screen holds the words and the meadow together */
+@media (min-width: 901px) and (min-height: 700px) and (pointer: fine) {
+  .w-hero { display: flex; flex-direction: column; min-height: 100svh; padding-top: 104px; }
+  .w-hero > .wrap { margin-block: auto; }
+  .w-hero .breath-card { width: min(100%, calc(100svh - 104px - 290px)); justify-self: end; }
+  .w-hero .land { flex: none; height: clamp(240px, 32svh, 340px); margin-top: -24px; }
+}
+/* low laptop screens: a shorter meadow and a smaller title keep the first screen whole */
+@media (min-width: 901px) and (min-height: 700px) and (max-height: 800px) and (pointer: fine) {
+  .w-hero { padding-top: 72px; }
+  .w-hero .hero-title { font-size: 48px; line-height: 1.08; }
+  .w-hero .land { height: 220px; margin-top: -40px; }
+  .w-hero .breath-card { width: min(100%, 400px); }
+}
+.w-film { --sky: #24433d; --next: #edf0eb; padding-bottom: 0; }
+.w-two { --sky: #edf0eb; --next: #e2ebdd; --lift: -96px; }
+.w-tech { --sky: #e2ebdd; --next: #f6e0cb; --lift: var(--s-300); }
+.w-tag { --sky: #f6e0cb; --next: #f6e0cb; padding-bottom: 0; }
+.w-meadow { --sky: #f6e0cb; --next: #f2d3b4; --land-h: 480px; }
+.w-iphone { --sky: #f2d3b4; --next: #2e4740; --lift: -80px; }
+.w-pricing { --sky: #2e4740; --next: #1c2724; --lift: var(--s-300); }
+.w-faq { --sky: #1c2724; --next: #141c1a; --lift: var(--s-300); }
+.w-final { --sky: #141c1a; --next: #0e1413; padding-bottom: 0; }
+.w-tag .land, .w-final .land { margin-top: var(--s-400); }
+
+/* Golden hour: a little more ink so the muted text stays readable */
+.w-tag, .w-meadow, .w-iphone { --muted: #4a4a3c; }
+.w-meadow .facts p { color: var(--muted); }
+
+/* Dusk and night: light type, darker cards */
+.w-pricing, .w-faq, .w-final { --text: #edf0eb; --muted: #c9d6cc; --line: rgba(237, 240, 235, 0.14); --surface: #35534a; --h-from: #edf0eb; --h-to: #a9bfb1; --accent-text: #edf0eb; --focus: #edb27e; color: var(--text); }
+.w-faq, .w-final { --surface: #26332f; }
+.w-pricing .eyebrow, .w-faq .eyebrow, .w-final .eyebrow { color: var(--apricot); }
+.w-pricing .plan:not(.plus) { background: var(--surface); color: var(--text); }
+.w-pricing .plan.plus { background: var(--apricot); color: #1e2b28; }
+.w-pricing .plan.plus li svg { color: #1e2b28; }
+.w-pricing .plan.plus .note { color: rgba(30, 43, 40, 0.78); }
+.w-faq a { color: var(--apricot); }
+.w-final .final { background: transparent; padding-bottom: 0; }
+
+/* The friend from the App Store screenshots stands in the first meadow */
+.land .friend { position: absolute; z-index: 1; right: max(2%, calc(50% - 720px)); bottom: 0; width: auto; height: 96%; pointer-events: none; }
+
+.footer { background: #0e1413; color: #c9d6cc; margin-top: 0; border: 0; }
+.footer a, .footer .brand { color: #edf0eb; }
+.motion-toggle { min-height: 44px; padding: 0 var(--s-200); border: 1px solid rgba(237, 240, 235, 0.24); border-radius: 9999px; background: transparent; color: #edf0eb; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+
+@media (max-width: 720px), (pointer: coarse) and (max-height: 540px) {
+  .world { --land-h: 200px; }
+  .world.pad, .world.tagline-band, .w-film { padding-bottom: 0 !important; }
+  .w-meadow { --land-h: 320px; }
+  .w-two, .w-iphone { --lift: var(--s-200); }
+  .w-hero { --next: #edf0eb; }   /* the film band is desktop only */
+  .land .friend { height: 84%; right: 0; }
+}

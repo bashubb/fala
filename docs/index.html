@@ -26,7 +26,7 @@
 <link rel="apple-touch-icon" href="assets/fav/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/landing.css?v=4">
-<link rel="stylesheet" href="assets/fala.css?v=4">
+<link rel="stylesheet" href="assets/fala.css?v=6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "Is Fala free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Box breathing, the longer exhale, today’s breath, your meadow and the First week program are free. Fala Premium unlocks every technique, your own rhythm, all programs, full statistics and Apple Health."}},
+    {"@type": "Question", "name": "Is Fala free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Box breathing, a three-day starter program built around your goal, your meadow up to a young tree and the small Home Screen widget are free. Fala Premium unlocks every technique, your own rhythm, all programs, the whole meadow and its guests, Lock Screen widgets, Control Center, full statistics and Apple Health."}},
     {"@type": "Question", "name": "How long does a session take?", "acceptedAnswer": {"@type": "Answer", "text": "Most sessions take two to five minutes. Three minutes a day is enough to feel the difference in your rhythm."}},
     {"@type": "Question", "name": "Does Fala work with Apple Health?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with Fala Premium. Turn on Apple Health in Profile and every finished session is saved as mindful minutes. Fala only writes to Apple Health and never reads from it."}},
     {"@type": "Question", "name": "Does my data leave my iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your sessions, ratings and settings stay on your iPhone. Only your subscription status is checked with Apple and our purchase provider. There is no account, no ads and no tracking."}}
@@ -88,7 +88,8 @@
   <button class="film-intro-skip" type="button">Skip</button>
   <div class="film-intro-ui" aria-hidden="true"><span class="film-intro-hint">Swipe up hard to skip</span></div>
 </section>
-<section class="hero" aria-labelledby="hero-title">
+<section class="world w-hero hero" aria-labelledby="hero-title">
+  <canvas class="hero-birds" id="hero-birds" aria-hidden="true"></canvas>
   <div class="wrap hero-grid">
     <div class="reveal m-fit">
       <span class="eyebrow">Breathing exercises for iPhone</span>
@@ -113,9 +114,10 @@
       </div>
     </div>
   </div>
+  <div class="land land-hero" data-land="hero" aria-hidden="true"><img class="friend" src="assets/media/meadow-friend.svg" alt="" width="580" height="640"></div>
 </section>
 
-<section class="d-only film-band" id="film" aria-labelledby="film-title">
+<section class="world w-film d-only film-band" id="film" aria-labelledby="film-title">
   <div class="wrap film-grid">
     <div class="film-copy reveal">
       <span class="eyebrow">Fala in motion</span>
@@ -136,9 +138,10 @@
       <li><button class="chapter" type="button" data-from="34.4" data-to="42.2"><span class="ic"><svg aria-hidden="true"><use href="#i-sun"/></svg></span><span class="txt"><b>Energy</b><span>A little every day, and your meadow grows with you.</span></span><i class="bar"></i></button></li>
     </ol>
   </div>
+  <div class="land land-film" data-land="film" aria-hidden="true"></div>
 </section>
 
-<section class="pad" id="two" aria-labelledby="two-title">
+<section class="world w-two pad" id="two" aria-labelledby="two-title">
   <div class="wrap">
     <div class="center reveal">
       <span class="eyebrow">Two ways in</span>
@@ -156,7 +159,7 @@
           <li><span>3</span>Three minutes, then your meadow grows</li>
         </ol>
         <p class="way-best"><b>Best for</b> a calm start, a reset after lunch, winding down.</p>
-        <div class="way-phone"><div class="iphone" data-finish="pro-max-silver"><img class="front" src="assets/media/iphone-world.webp" alt="Today screen: a forest with a fox and a beaver, a 120 day streak and the program 7 nights of better sleep" width="840" height="1741" loading="lazy"></div></div>
+        <div class="way-phone"><div class="iphone" data-finish="pro-max-silver"><img class="front" src="assets/media/iphone-world.webp" alt="Today screen: a forest with a fox, a beaver and a squirrel, a 120 day streak and the program 7 nights of better sleep" width="840" height="1741" loading="lazy"></div></div>
       </article>
       <article class="way dark reveal" style="--c:var(--deep)">
         <div class="way-head">
@@ -173,6 +176,7 @@
       </article>
     </div>
   </div>
+  <div class="land land-two" data-land="two" aria-hidden="true"></div>
 </section>
 
 <section class="scene prism-scene d-only" id="how" data-scene="prism" aria-labelledby="how-title">
@@ -216,7 +220,7 @@
   </div>
 </section>
 
-<section class="pad" id="techniques" aria-labelledby="tech-title">
+<section class="world w-tech pad" id="techniques" aria-labelledby="tech-title">
   <div class="wrap">
     <div class="center reveal">
       <span class="eyebrow">Techniques</span>
@@ -225,22 +229,25 @@
     </div>
     <div class="tiles">
       <article class="tile reveal" style="--c:var(--surface)"><span class="big">4·4·4·4</span><span class="tag">Free</span><h3>Box breathing</h3><p>Four even phases. Simple and predictable, it helps you focus and settle.</p></article>
-      <article class="tile reveal d1" style="--c:var(--mist)"><span class="big">4·6</span><span class="tag">Free</span><h3>Longer exhale</h3><p>Breathe out longer than you breathe in. A quick way to wind down.</p></article>
+      <article class="tile reveal d1" style="--c:var(--mist)"><span class="big">4·6</span><h3>Longer exhale</h3><p>Breathe out longer than you breathe in. A quick way to wind down.</p></article>
       <article class="tile reveal d2" style="--c:var(--apricot-soft)"><span class="big">4·7·8</span><h3>4-7-8 breathing</h3><p>A long hold and a slow exhale. Made for the minutes before sleep.</p></article>
       <article class="tile reveal" style="--c:var(--bg-2)"><span class="big">5·5</span><h3>Coherence</h3><p>An even, steady rhythm of about six breaths a minute.</p></article>
       <article class="tile reveal d1" style="--c:var(--lilac)"><span class="big">2·1·6</span><h3>The sigh</h3><p>A double inhale and a long sigh out. A reset in a minute.</p></article>
       <article class="tile dark reveal d2"><span class="big">+</span><span class="tag">Yours</span><h3>Custom rhythm</h3><p>Set every phase yourself, from one to ten seconds.</p></article>
     </div>
   </div>
+  <div class="land land-beavers" data-land="beavers" aria-hidden="true"></div>
 </section>
 
-<section class="tagline-band" aria-label="Fala in one line">
+<section class="world w-tag tagline-band" aria-label="Fala in one line">
+  <canvas class="sec-sky" data-sky="day" data-bg="#f6e0cb" aria-hidden="true"></canvas>
   <div class="wrap">
     <p class="tagline" data-tagline><span class="hl">Learn to breathe again.</span><br>A few minutes a day for calmer days and deeper sleep.</p>
   </div>
+  <div class="land land-golden" data-land="golden" aria-hidden="true"></div>
 </section>
 
-<section class="pad" style="background:var(--bg-2)" id="meadow" aria-labelledby="meadow-title">
+<section class="world w-meadow pad" id="meadow" aria-labelledby="meadow-title">
   <div class="wrap split">
     <div class="reveal">
       <span class="eyebrow">Your meadow</span>
@@ -251,11 +258,13 @@
         <li><span><svg aria-hidden="true"><use href="#i-chart-bar"/></svg></span><div><b>See what helps you</b><p>Minutes, streaks, times of day and the exercises that work for you.</p></div></li>
       </ul>
     </div>
-    <div class="split-phone reveal d1"><div class="iphone" data-finish="pro-max-silver"><img class="front" src="assets/media/iphone-progress.webp" alt="Progress: 76 minutes this week, a 4 day streak, a 5 day best and 40 sessions" width="840" height="1741" loading="lazy"></div></div>
+    <div class="split-phone reveal d1"><div class="iphone" data-finish="pro-max-silver"><img class="front" src="assets/media/iphone-progress.webp" alt="Progress: minutes this week, a 120 day streak, 140 sessions and the breathing exercises that help most" width="840" height="1741" loading="lazy"></div></div>
   </div>
+  <div class="land land-forest" data-land="forest" aria-hidden="true"></div>
 </section>
 
-<section class="pad" id="iphone" aria-labelledby="iphone-title">
+<section class="world w-iphone pad" id="iphone" aria-labelledby="iphone-title">
+  <canvas class="sec-sky" data-sky="day" data-bg="#f2d3b4" aria-hidden="true"></canvas>
   <div class="wrap split flip">
     <div class="reveal">
       <span class="eyebrow">Made for iPhone</span>
@@ -270,25 +279,27 @@
         <span><svg aria-hidden="true"><use href="#i-bell"/></svg>Gentle reminders</span>
       </div>
     </div>
-    <div class="split-phone reveal d1"><div class="iphone" data-finish="pro-max-silver"><img class="front" src="assets/media/iphone-health.webp" alt="Profile: reminder at 21:30, daily goal 5 minutes, haptics, automatic night mode and Apple Health switched on" width="840" height="1741" loading="lazy"></div></div>
+    <div class="split-phone reveal d1"><div class="iphone" data-finish="pro-max-silver"><img class="front" src="assets/media/iphone-health.webp" alt="Profile: notifications at 21:30, daily goal 2 minutes, forest sounds, haptics, automatic night mode and Apple Health switched on" width="840" height="1741" loading="lazy"></div></div>
   </div>
+  <div class="land land-dusk" data-land="dusk" aria-hidden="true"></div>
 </section>
 
-<section class="pad" id="pricing" style="background:var(--bg-2)" aria-labelledby="pricing-title">
+<section class="world w-pricing pad" id="pricing" aria-labelledby="pricing-title">
+  <canvas class="sec-sky" data-sky="dusk" data-bg="#2e4740" aria-hidden="true"></canvas>
   <div class="wrap center">
     <div class="reveal">
       <span class="eyebrow">Free and Premium</span>
       <h2 class="title" id="pricing-title">Start free.<br>Go Premium when you want more.</h2>
-      <p class="lead">Today’s breath and your meadow stay free, always.</p>
+      <p class="lead">Box breathing stays free, and your first three days come with a program for your goal.</p>
     </div>
     <div class="plans">
       <article class="plan reveal">
         <h3 class="price">Free</h3>
         <ul>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Box breathing and the longer exhale</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Today’s breath, your meadow and streaks</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>The First week program</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Night mode, widgets and reminders</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Box breathing</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your meadow up to a young tree, with a quiet streak</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>A three-day starter program for your goal</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Night mode, reminders and the small widget</li>
         </ul>
       </article>
       <article class="plan plus reveal d1">
@@ -296,6 +307,8 @@
         <ul>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Every technique and your own rhythm</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>All programs for sleep, calm, focus and mornings</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>The whole meadow: forest, pond and guests</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Lock Screen widgets and Control Center</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Full statistics: what helps you most</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Mindful minutes in Apple Health</li>
         </ul>
@@ -303,16 +316,18 @@
       </article>
     </div>
   </div>
+  <div class="land land-evening" data-land="evening" aria-hidden="true"></div>
 </section>
 
-<section class="pad" id="faq" aria-labelledby="faq-title">
+<section class="world w-faq pad" id="faq" aria-labelledby="faq-title">
+  <canvas class="sec-sky" data-sky="night" data-bg="#1c2724" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="center reveal">
       <span class="eyebrow">FAQ</span>
       <h2 class="title" id="faq-title">Before your first breath</h2>
     </div>
     <div class="faq">
-      <details><summary>Is Fala free?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div>Yes. Box breathing, the longer exhale, today’s breath, your meadow and the First week program are free. Fala Premium unlocks every technique, your own rhythm, all programs, full statistics and Apple Health.</div></details>
+      <details><summary>Is Fala free?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div>Yes. Box breathing, a three-day starter program built around your goal, your meadow up to a young tree and the small Home Screen widget are free. Fala Premium unlocks every technique, your own rhythm, all programs, the whole meadow and its guests, Lock Screen widgets, Control Center, full statistics and Apple Health.</div></details>
       <details><summary>How long does a session take?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div>Most sessions take two to five minutes. Three minutes a day is enough to make it a habit, and you can always go longer.</div></details>
       <details><summary>Can I breathe with my eyes closed?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div>Yes. Gentle haptics follow the rhythm, so you feel each inhale, hold and exhale without looking. Soft phase sounds are optional.</div></details>
       <details><summary>What is night mode?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div>A dark session screen for the evening. The controls stay hidden until you tap and sounds are off by default. You can turn it on automatically from 21:00 to 6:00 in Profile.</div></details>
@@ -323,9 +338,11 @@
     </div>
     <p class="center small" style="margin-top:var(--s-400)">Something else? <a href="support/">Visit support</a></p>
   </div>
+  <div class="land land-night" data-land="night" aria-hidden="true"></div>
 </section>
 
-<section class="pad" aria-labelledby="final-title">
+<section class="world w-final pad" aria-labelledby="final-title">
+  <canvas class="sec-sky" data-sky="dusk" data-bg="#141c1a" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="final reveal">
       <h2 class="hero-title" id="final-title">Your next three minutes<br>can feel different.</h2>
@@ -336,6 +353,7 @@
       </div>
     </div>
   </div>
+  <div class="land land-last" data-land="last" aria-hidden="true"></div>
 </section>
 
 </main>
@@ -349,11 +367,13 @@
       <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
       <a href="https://bashubb.com/">More apps by bashubb</a>
     </nav>
+    <button class="motion-toggle" type="button" aria-pressed="false">Pause animations</button>
     <span>© 2026 bashubb</span>
   </div>
 </footer>
 
 <script src="assets/landing.js?v=4"></script>
+<script src="assets/meadow.js?v=2"></script>
 <script>
 (() => {
   const L = window.Landing;

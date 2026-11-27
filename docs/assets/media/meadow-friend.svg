@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 200 580 640" width="580" height="640"><g >
+<path d="M96 610 L66 420" stroke="#EDB27E" stroke-width="64" stroke-linecap="round"/>
+<path d="M66 420 L150 330" stroke="#C98B63" stroke-width="42" stroke-linecap="round"/>
+<path d="M40 934 C40 700 70 600 150 572 L260 566 C330 590 370 680 380 934 Z" fill="#EDB27E"/>
+<path d="M168 520 L172 580 C186 592 214 592 226 580 L222 520 Z" fill="#B97A55"/>
+<path d="M160 572 Q198 600 236 570" stroke="#D99A66" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M300 640 C360 660 400 660 440 650" stroke="#EDB27E" stroke-width="66" fill="none" stroke-linecap="round"/>
+<path d="M420 652 L560 640" stroke="#C98B63" stroke-width="44" stroke-linecap="round"/>
+<circle cx="196" cy="350" r="96" fill="#2B211C"/>
+<circle cx="120" cy="400" r="70" fill="#2B211C"/>
+<circle cx="272" cy="400" r="70" fill="#2B211C"/>
+<circle cx="110" cy="470" r="56" fill="#2B211C"/>
+<circle cx="286" cy="470" r="56" fill="#2B211C"/>
+<circle cx="150" cy="300" r="58" fill="#2B211C"/>
+<circle cx="246" cy="300" r="58" fill="#2B211C"/>
+<circle cx="196" cy="270" r="54" fill="#2B211C"/>
+<circle cx="96" cy="440" r="46" fill="#2B211C"/>
+<circle cx="300" cy="430" r="46" fill="#2B211C"/>
+<circle cx="130" cy="520" r="40" fill="#2B211C"/>
+<circle cx="266" cy="520" r="40" fill="#2B211C"/>
+<ellipse cx="198" cy="440" rx="74" ry="84" fill="#C98B63"/>
+<circle cx="150" cy="372" r="30" fill="#2B211C"/>
+<circle cx="190" cy="360" r="32" fill="#2B211C"/>
+<circle cx="232" cy="368" r="30" fill="#2B211C"/>
+<circle cx="266" cy="392" r="24" fill="#2B211C"/>
+<circle cx="128" cy="394" r="22" fill="#2B211C"/>
+<ellipse cx="124" cy="452" rx="12" ry="18" fill="#B97A55"/><ellipse cx="272" cy="452" rx="12" ry="18" fill="#B97A55"/>
+<path d="M156 438 Q168 424 180 438 M216 438 Q228 424 240 438" stroke="#2B211C" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="152" cy="466" r="14" fill="#E07B5F" opacity="0.35"/><circle cx="244" cy="466" r="14" fill="#E07B5F" opacity="0.35"/>
+<path d="M172 474 Q198 510 224 474 Q198 486 172 474 Z" fill="#2B211C"/><path d="M184 490 Q198 500 212 490 Q198 494 184 490 Z" fill="#E07B5F"/>
+</g></svg>
